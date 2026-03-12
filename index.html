@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sweet Heavens - Premium Dessert Shop</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-left">
+                <div class="logo">
+                    <span class="logo-icon">
+                        <img src="https://sweetheaven.com.tr/wp-content/uploads/2023/03/sweet-logo.png" alt="Logo"
+                            width="40" height="40">
+                    </span>
+                    <span class="logo-text">SWEET HEAVENS</span>
+                </div>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#store" class="nav-link">Store</a></li>
+                <li><a href="#recipes" class="nav-link">Recipes</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+            </ul>
+            <div class="nav-right">
+                <button class="cart-btn" id="cartBtn">
+                    <span class="cart-icon">🛒</span>
+                    <span class="cart-count" id="cartCount">0</span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-menu-toggle" id="mobileMenuToggle">☰</button>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-left">
+            <!-- Featured Product -->
+            <div class="featured-box">
+                <div class="featured-content">
+                    <h1 class="featured-title">CHOCOLATE<br>DELIGHTS</h1>
+                    <div class="featured-images-container">
+                        <div class="featured-product-image">
+                            <img src="https://www.joyflorist.in/uploaded/product/IND13023.webp" alt="Chocolate Delights"
+                                class="featured-img">
+                        </div>
+                        <div class="featured-product-image">
+                            <img src="https://simplegreenmoms.com/wp-content/uploads/2021/07/easy-desserts-to-make-at-home.jpg"
+                                alt="Desserts" class="featured-img">
+                        </div>
+                    </div>
+                    <div class="featured-info-overlay">
+                        <p class="from-text">FROM</p>
+                        <p class="price-big">$18</p>
+                    </div>
+                    <div class="featured-footer">
+                        <h3 class="tagline">Freshly crafted treats,<br>made just for you ❤️</h3>
+                        <div class="rating-box">
+                            <span class="rating">4.2 ⭐</span>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Top 5 Picks -->
+            <div class="top-picks-section">
+                <h2 class="picks-title">TOP-5<br>PICKS</h2>
+                <div class="picks-list">
+                    <div class="pick-item-row">
+                        <div class="pick-icon">
+                            <img src="https://dairyfarmersofcanada.ca/sites/default/files/image_file_browser/conso_recipe/croissant-french-toast-with-fresh-berries.jpg"
+                                alt="Berry Croissant"
+                                style="width:50px; height:50px; border-radius:50%; object-fit:cover;">
+                        </div>
+                        <div class="pick-text">
+                            <p class="pick-name">Berry Croissant</p>
+                            <p class="pick-desc">Fresh Croissant with Berries</p>
+                        </div>
+                    </div>
+                    <div class="pick-item-row">
+                        <div class="pick-icon">
+                            <img src="https://justbakedcake.com/wp-content/uploads/2020/09/Chocochip-pastry.jpg"
+                                alt="Chocolate Pastry"
+                                style="width:50px; height:50px; border-radius:50%; object-fit:cover;">
+                        </div>
+                        <div class="pick-text">
+                            <p class="pick-name">Pastry</p>
+                            <p class="pick-desc">Layered Pastry</p>
+                        </div>
+                    </div>
+                    <div class="pick-item-row">
+                        <div class="pick-icon">
+                            <img src="https://butternutbakeryblog.com/wp-content/uploads/2019/03/frosted-sugar-cookie.jpg"
+                                alt="Sugar Cookies"
+                                style="width:50px; height:50px; border-radius:50%; object-fit:cover;">
+                        </div>
+                        <div class="pick-text">
+                            <p class="pick-name">Sugar Cookies</p>
+                            <p class="pick-desc">Classic Sweet Treats</p>
+                        </div>
+                    </div>
+                    <div class="pick-item-row">
+                        <div class="pick-icon">
+                            <img src="https://cdn.prod.website-files.com/614a379840dbad1848e598c2/679906d29abceb2bbceb06b3_6799062816366d61273c52b4_IMG_1560.jpeg"
+                                alt="Velvet Cake" style="width:50px; height:50px; border-radius:50%; object-fit:cover;">
+                        </div>
+                        <div class="pick-text">
+                            <p class="pick-name">Velvet Cake</p>
+                            <p class="pick-desc">Rich and Creamy</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Hero Right Sidebar -->
+        <div class="hero-right">
+            <!-- Owners Section -->
+            <div class="owners-card">
+                <h3 class="owners-title">OWNERS OF<br>THE SHOP</h3>
+                <p class="owners-subtitle">
+                <h4>Hasnain & Harshal!</h4>
+                </p>
+                <div class="owners-photo-container">
+                    <img src="Owners.jpeg" alt="Shop Owners" width="250" height="300">
+                </div>
+
+                <p> Hasnain & Harshal is the passionate duo behind Sweet Heavens, dedicated to creating exceptional
+                    desserts with love and creativity.</p>
+
+                <button class="btn-primary">MEET THE OWNERS</button>
+
+            </div>
+
+            <!-- Specials Card -->
+            <div class="specials-card">
+                <div class="specials-header">
+                    <span class="logo-small">🍰</span>
+                    <span class="sweet-heavens-label">
+                        <h4>SWEET HEAVENS</h4>
+                    </span>
+                    <button class="menu-btn">Order Now!</button>
+                </div>
+                <div class="special-item">
+                    <div class="special-image">
+                        <img src="https://thumbs.dreamstime.com/z/dreamy-chocolate-delight-ice-cream-sundae-sauce-sprinkles-chips-indulge-mouth-watering-topped-rich-decadent-318687838.jpg?w=768"
+                            alt="Chocolate Delights" width="520px" height="auto"
+                            style="border-radius: 10px; object-fit: cover;">
+                    </div>
+                    <p class="special-name">DREAMY CHOCOLATE<br>DELIGHTS</p>
+                    <p class="special-price">FROM $34</p>
+                    <span>
+                        <h3>4.6 ⭐
+                    </span></h3></span>
+                </div>
+
+                <div class="special-bottom-icons">
+                    <button class="icon-btn">🍪</button>
+                    <button class="icon-btn">🍰</button>
+                    <button class="icon-btn">👨‍🍳</button>
+
+                </div>
+            </div>
+    </section>
+
+    <!-- Store/Products Section -->
+    <section class="store" id="store">
+        <h2>Our Specials</h2>
+        <div class="products-grid" id="productsGrid">
+            <!-- Products will be dynamically loaded here -->
+        </div>
+    </section>
+
+
+    <!-- Recipes Section -->
+
+    <section class="recipes" id="recipes">
+
+        <h2>Featured Recipes</h2>
+        <div class="recipes-grid" id="recipesGrid">
+        </div>
+
+    </section>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Shopping Cart</h2>
+                <button class="close-btn" id="closeCart">&times;</button>
+            </div>
+            <div class="cart-items" id="cartItems">
+                <p class="empty-cart">Your cart is empty</p>
+            </div>
+            <div class="cart-footer">
+                <div class="cart-total">
+                    <span>Total:</span>
+                    <span id="cartTotal">$0.00</span>
+                </div>
+                <button class="btn-primary" id="checkoutBtn">Checkout</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-content">
+            <h2>About Sweet Heavens</h2>
+            <p>Welcome to Sweet Heavens, where we craft the finest desserts with premium ingredients and love. Since
+                2015, we've been delighting customers with our unique creations.</p>
+            <div class="about-features">
+                <div class="feature">
+                    <h3>🎯 Quality</h3>
+                    <p>Only the finest ingredients</p>
+                </div>
+                <div class="feature">
+                    <h3>🚚 Fast Delivery</h3>
+                    <p>Fresh to your door</p>
+                </div>
+                <div class="feature">
+                    <h3>💝 Custom Orders</h3>
+                    <p>Personalized creations</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <p>&copy; 2026 Sweet Heavens. All rights reserved.<br> Created with ❤️ for dessert lovers</p>
+            <div class="social-links">
+                <a href="#">Facebook</a>
+                <a href="https://www.instagram.com/btwits_h03/">Instagram</a>
+                <a href="#">Twitter</a>
+            </div>
+        </div>
+    </footer>
+
+
+
+    <script src="script.js"></script>
+</body>
+
+</html>

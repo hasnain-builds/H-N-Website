@@ -1,0 +1,252 @@
+{
+  "shop": {
+    "name": "Sweet Heavens",
+    "tagline": "Freshly Crafted Treats Made Just For You",
+    "established": 2015,
+    "colors": {
+      "primary_green": "#2d5f2e",
+      "primary_orange": "#c67c4e"
+    }
+  },
+  "products": [
+    {
+      "id": 1,
+      "name": "Chocolate Cookies",
+      "price": 18,
+      "currency": "USD",
+      "icon": "🍪",
+      "category": "cookies",
+      "description": "Classic chocolate chip cookies with premium cocoa",
+      "rating": 4.8,
+      "reviews": 142,
+      "inStock": true,
+      "ingredients": [
+        "flour",
+        "butter",
+        "chocolate",
+        "sugar",
+        "eggs",
+        "vanilla"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "Berry Croissant",
+      "price": 12,
+      "currency": "USD",
+      "icon": "🥐",
+      "category": "pastry",
+      "description": "Crispy croissant filled with fresh berries",
+      "rating": 4.6,
+      "reviews": 98,
+      "inStock": true,
+      "ingredients": [
+        "flour",
+        "butter",
+        "berries",
+        "sugar",
+        "eggs"
+      ]
+    },
+    {
+      "id": 3,
+      "name": "Velvet Cake",
+      "price": 23,
+      "currency": "USD",
+      "icon": "🎂",
+      "category": "cake",
+      "description": "Rich and creamy red velvet cake",
+      "rating": 4.9,
+      "reviews": 187,
+      "inStock": true,
+      "ingredients": [
+        "flour",
+        "cocoa",
+        "buttermilk",
+        "cream cheese",
+        "eggs",
+        "food coloring"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "Chocolate Crown",
+      "price": 23,
+      "currency": "USD",
+      "icon": "🍫",
+      "category": "cake",
+      "description": "Decadent chocolate crown on sale",
+      "rating": 4.7,
+      "reviews": 156,
+      "inStock": true,
+      "ingredients": [
+        "dark chocolate",
+        "butter",
+        "sugar",
+        "eggs",
+        "flour",
+        "cocoa powder"
+      ]
+    },
+    {
+      "id": 5,
+      "name": "Vanilla Cupcakes",
+      "price": 15,
+      "currency": "USD",
+      "icon": "🧁",
+      "category": "cupcake",
+      "description": "Assorted flavored gourmet cupcakes",
+      "rating": 4.5,
+      "reviews": 112,
+      "inStock": true,
+      "ingredients": [
+        "flour",
+        "sugar",
+        "butter",
+        "eggs",
+        "vanilla",
+        "baking powder"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "Strawberry Tart",
+      "price": 16,
+      "currency": "USD",
+      "icon": "🍓",
+      "category": "tart",
+      "description": "Fresh strawberry artisan tart",
+      "rating": 4.7,
+      "reviews": 134,
+      "inStock": true,
+      "ingredients": [
+        "pastry dough",
+        "strawberries",
+        "custard",
+        "sugar",
+        "butter"
+      ]
+    }
+  ],
+  "recipes": [
+    {
+      "id": 1,
+      "title": "Homemade Fudgy Brownies",
+      "time": "45 minutes",
+      "difficulty": "Easy",
+      "icon": "🍫",
+      
+      "description": "Learn to make delicious fudgy brownies",
+      "servings": 12,
+      "ingredients": [
+        "2 cups all-purpose flour",
+        "1 cup butter",
+        "2 cups sugar",
+        "4 eggs",
+        "1 cup cocoa powder",
+        "1 tsp vanilla extract"
+      ],
+      "instructions": [
+        "Preheat oven to 350°F",
+        "Mix butter and sugar",
+        "Add eggs and vanilla",
+        "Fold in flour and cocoa",
+        "Bake for 35-40 minutes"
+      ]
+    },
+    {
+      "id": 2,
+      "title": "French Macarons",
+      "time": "2 hours",
+      "difficulty": "Hard",
+      "icon": "🎨",
+      "description": "Master the art of delicate macarons",
+      "servings": 24,
+      "ingredients": [
+        "200g ground almonds",
+        "200g powdered sugar",
+        "100g egg whites",
+        "food coloring",
+        "100g butter",
+        "100g powdered sugar (for filling)"
+      ],
+      "instructions": [
+        "Fold almonds and powdered sugar",
+        "Beat egg whites to stiff peaks",
+        "Fold mixture together",
+        "Pipe onto baking sheet",
+        "Let rest for 30 minutes",
+        "Bake at 300°F for 15 minutes"
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Cheesecake Paradise",
+      "time": "3 hours",
+      "difficulty": "Medium",
+      "icon": "<img src='https://cheesecake-paradise-v1771535503.websitepro-cdn.com/wp-content/uploads/2024/07/cake-06-3-2.png' alt='Cheesecake' class='recipe-image'>",
+      "description": "Creamy NY style cheesecake recipe",
+      "servings": 8,
+      "ingredients": [
+        "2 cups graham cracker crumbs",
+        "100g butter",
+        "1kg cream cheese",
+        "200g sugar",
+        "4 eggs",
+        "240ml sour cream",
+        "1 tsp vanilla extract"
+      ],
+      "instructions": [
+        "Make crust with graham crackers",
+        "Beat cream cheese until smooth",
+        "Add sugar and eggs",
+        "Fold in sour cream and vanilla",
+        "Pour into crust",
+        "Bake at 325°F for 60 minutes"
+      ]
+    },
+    {
+      "id": 4,
+      "title": "Crème Brûlée",
+      "time": "1 hour",
+      "difficulty": "Medium",
+      "icon": "✨",
+      "description": "Classic French custard dessert",
+      "servings": 4,
+      "ingredients": [
+        "1 vanilla bean",
+        "250ml heavy cream",
+        "250ml milk",
+        "5 egg yolks",
+        "100g sugar",
+        "sugar for topping"
+      ],
+      "instructions": [
+        "Heat cream and milk with vanilla",
+        "Whisk egg yolks with sugar",
+        "Temper eggs with hot cream",
+        "Strain mixture",
+        "Bake in water bath at 325°F for 40 minutes",
+        "Chill and torch top before serving"
+      ]
+    }
+  ],
+  "team": [
+    {
+      "id": 1,
+      "name": "Chef Marco",
+      "role": "Lead Chef",
+      "specialty": "Pastries and Cakes",
+      "experience": 15,
+      "icon": "👨‍🍳"
+    },
+    {
+      "id": 2,
+      "name": "Chef Sarah",
+      "role": "Head Pastry Chef",
+      "specialty": "Chocolate Creations",
+      "experience": 12,
+      "icon": "👩‍🍳"
+    }
+  ]
+}
