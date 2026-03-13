@@ -343,8 +343,14 @@ document.head.appendChild(style);
 const mobileMenuToggle = document.getElementById('mobileMenuToggle');
 const navMenu = document.querySelector('.nav-menu');
 
-mobileMenuToggle.addEventListener('click', () => {
-    navMenu.style.display = navMenu.style.display === 'flex' ? 'none' : 'flex';
+mobileMenuToggle.addEventListener("click", () => {
+    navMenu.classList.toggle("active");
+});
+
+document.querySelectorAll(".nav-link").forEach(link => {
+    link.addEventListener("click", () => {
+        navMenu.classList.remove("active");
+    });
 });
 
 // ========== Smooth Scroll for Navigation =========

@@ -137,16 +137,12 @@ body {
     font-weight: 700;
 }
 
-.mobile-menu-toggle {
+.mobile-menu-toggle{
     display: none;
     background: none;
     border: none;
-    font-size: 1.5rem;
+    font-size: 1.6rem;
     cursor: pointer;
-    position: fixed;
-    top: 1rem;
-    right: 1rem;
-    z-index: 101;
 }
 
 /* ========== Hero Section ========== */
@@ -972,9 +968,25 @@ body {
 }
 
 @media (max-width: 768px) {
-    .nav-menu {
-        display: none;
-    }
+    .nav-menu{
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background: white;
+
+    flex-direction: column;
+    align-items: center;
+    gap: 1.5rem;
+
+    display: none;   /* hidden by default */
+    padding: 1.5rem 0;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+.nav-menu.active{
+    display: flex;   /* shown only when clicked */
+}
 
     .mobile-menu-toggle {
         display: block;
@@ -1053,4 +1065,95 @@ body {
     .specials-card {
         padding: 1rem;
     }
+}
+
+/* Make product card layout vertical */
+.product-card{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Allow product info to stretch */
+.product-info{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* Push button to bottom */
+.add-to-cart{
+    margin-top: auto;
+}
+
+/* Make recipe card vertical */
+.recipe-card{
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+}
+
+/* Stretch content */
+.recipe-content{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+/* Push difficulty badge to bottom */
+.recipe-difficulty{
+    margin-top: auto;
+}
+/* Center recipe card text */
+.recipe-content{
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    text-align: center;
+    align-items: center;
+}
+
+/* Keep difficulty badge centered at bottom */
+.recipe-difficulty{
+    margin-top: auto;
+}
+
+@media (max-width:768px){
+
+    .nav-container{
+        display:flex;
+        align-items:center;
+        justify-content:space-between;
+    }
+
+    .nav-menu{
+        position:absolute;
+        top:70px;
+        left:0;
+        width:100%;
+        background:white;
+        flex-direction:column;
+        gap:1.5rem;
+        padding:1.5rem 0;
+        align-items:center;
+
+        max-height:0;
+        overflow:hidden;
+        transition:max-height 0.35s ease;
+    }
+
+    .nav-menu.active{
+        max-height:300px;
+    }
+
+    .mobile-menu-toggle{
+        display:block;
+    }
+
+    .nav-right{
+        display:flex;
+        align-items:center;
+        gap:12px;
+    }
+
 }
